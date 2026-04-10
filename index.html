@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Arianne's Website</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      color: white;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .profile-pic {
+      border-radius: 50%;
+      width: 120px;
+      height: 120px;
+      border: 3px solid white;
+    }
+
+    h1 {
+      margin: 15px 0;
+    }
+
+    .bio {
+      opacity: 0.9;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 10px;
+      background: white;
+      color: #333;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #f1f1f1;
+    }
+
+    .links {
+      margin-top: 20px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 5px;
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    .links a:hover {
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <img src="https://via.placeholder.com/150" class="profile-pic">
+
+    <h1>Hello, I'm Arianne 👋</h1>
+
+    <p class="bio">
+      I'm a beginner learning how to build websites using vibe coding.
+      I enjoy learning new things and creating cool projects!
+    </p>
+
+    <button onclick="changeText()">Click me!</button>
+
+    <p id="message"></p>
+
+    <div class="links">
+      <a href="#">Instagram</a>
+      <a href="#">GitHub</a>
+      <a href="#">Email</a>
+    </div>
+  </div>
+
+  <script>
+    function changeText() {
+      const message = document.getElementById("message");
+      message.innerText = "✨ You're awesome for visiting!";
+      message.style.marginTop = "10px";
+    }
+  </script>
+
+</body>
+</html>
